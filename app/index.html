@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NusaStat - National Statistics of Indonesia</title>
+<meta name="description" content="NusaStat: population, economy, prices, labour and regions of Indonesia, 2015-2025, for all 38 provinces.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#/"><span class="brand-mark">NS</span><span class="brand-text">NusaStat<span class="brand-sub">National Statistics of Indonesia</span></span></a>
+    <button id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-label="Menu">Menu</button>
+    <nav id="main-nav" class="main-nav" aria-label="Main navigation"></nav>
+    <div class="search-wrap">
+      <input id="global-search" type="search" placeholder="Search provinces or pages ( / )" aria-label="Search provinces or pages">
+      <div id="search-results" class="search-results" hidden></div>
+    </div>
+    <button id="theme-btn" class="btn theme-btn" type="button">Dark</button>
+  </div>
+</header>
+<main id="view" class="page"></main>
+<footer class="site-footer">
+  <p><strong>NusaStat</strong> - an original, illustrative statistics portal for Indonesia. Figures are a consistent illustrative dataset for demonstration, modelled on the shape of official statistics; they are not official BPS figures. Exchange rate for USD display: Rp 15,500 per US$, fixed.</p>
+  <p><a href="#/">Dashboard</a> &middot; <a href="#/population">Population</a> &middot; <a href="#/economy">Economy</a> &middot; <a href="#/prices">Prices</a> &middot; <a href="#/labour">Labour</a> &middot; <a href="#/regions">Regions</a> &middot; <a href="#/compare">Compare</a> &middot; <a href="#/about">About</a></p>
+</footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
